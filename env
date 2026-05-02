@@ -1,0 +1,3 @@
+SECRET_KEY=@z!Jke)cEddr_A4k64sE$4RQg0UbVyW^nbPx7P^@728a!X4zK$ao9UyKn2$u
+DEBUG=True
+ALLOWED_HOSTS=localhost,127.0.0.1

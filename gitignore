@@ -1,0 +1,8 @@
+# Lab 15: .env файлы git-ке кірмеуі керек — ішінде құпия деректер бар!
+.env
+
+__pycache__/
+*.pyc
+db.sqlite3
+staticfiles/
+venv/
