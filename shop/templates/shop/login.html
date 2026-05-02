@@ -1,0 +1,27 @@
+{% extends 'shop/base.html' %}
+
+{% block content %}
+<div class="form-container">
+    <h2>Вход в систему</h2>
+
+    {% if error %}
+        <p style="color: #cf6679; text-align: center;">{{ error }}</p>
+    {% endif %}
+
+    <form method="POST">
+        {% csrf_token %}
+        <p>
+            <label for="username">Логин</label>
+            <input type="text" name="username" id="username" required>
+        </p>
+        <p>
+            <label for="password">Пароль</label>
+            <input type="password" name="password" id="password" required>
+        </p>
+        <button type="submit" class="btn-submit">Войти</button>
+    </form>
+
+    <br>
+    <a href="{% url 'register' %}" class="link-cancel">Нет аккаунта? Зарегистрироваться</a>
+</div>
+{% endblock %}

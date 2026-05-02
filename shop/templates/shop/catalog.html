@@ -1,0 +1,14 @@
+{% extends 'shop/base.html' %}
+
+{% block content %}
+<h1>Все товары</h1>
+<div class="product-grid">
+    {% for item in products %}
+    <div class="product-card">
+        <h3>{{ item.title }}</h3>
+        <p>Цена: {{ item.price }} тг.</p>
+        <a href="{% url 'detail' item.id %}">Подробнее</a>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

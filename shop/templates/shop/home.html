@@ -1,0 +1,20 @@
+{% extends 'shop/base.html' %}
+
+{% block content %}
+<section class="welcome">
+    <h1>Добро пожаловать в ICE Shop</h1>
+    <p>Выберите категорию товаров:</p>
+</section>
+
+<div class="product-grid">
+    {% for cat in categories %}
+    <div class="product-card">
+        <h3>{{ cat.name }}</h3>
+        <p>{{ cat.description|truncatewords:10 }}</p>
+        <a href="{% url 'catalog' %}">Смотреть товары</a>
+    </div>
+    {% empty %}
+    <p>Категорий пока нет. Добавьте их через <a href="/admin">админку</a>!</p>
+    {% endfor %}
+</div>
+{% endblock %}
